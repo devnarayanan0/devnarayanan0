@@ -1,20 +1,15 @@
 # @devnarayanan0
 
-<table width="100%">
-<tr>
-<td valign="middle" width="60%">
+<div align="center">
 
 **Dev Narayanan M, IN**
 
-</td>
-<td valign="middle" align="right" width="40%">
-<a href="https://devnarayanan0.vercel.app"><img src="Assets/icons/globe.svg" height="36" alt="Website"/></a>&nbsp;
-<a href="mailto:devnarayananmp@outlook.com"><img src="Assets/icons/gmail.svg" height="36" alt="Email"/></a>&nbsp;
-<a href="https://www.linkedin.com/in/devnarayanan0/"><img src="Assets/icons/linkedin.svg" height="36" alt="LinkedIn"/></a>&nbsp;
+<a href="https://devnarayanan0.vercel.app"><img src="Assets/icons/globe.svg" height="36" alt="Website"/></a>&nbsp;&nbsp;
+<a href="mailto:devnarayananmp@outlook.com"><img src="Assets/icons/gmail.svg" height="36" alt="Email"/></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/devnarayanan0/"><img src="Assets/icons/linkedin.svg" height="36" alt="LinkedIn"/></a>&nbsp;&nbsp;
 <a href="https://x.com/iDevAsh_"><img src="Assets/icons/x.svg" height="36" alt="X"/></a>
-</td>
-</tr>
-</table>
+
+</div>
 
 <table>
 <tr>
