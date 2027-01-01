@@ -14,7 +14,10 @@
 <table>
 <tr>
 <td valign="top" width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=devnarayanan0&show_icons=true&hide_border=true&theme=transparent" alt="GitHub metrics" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=devnarayanan0&theme=github_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=devnarayanan0&theme=github" alt="GitHub stats" />
+</picture>
 
 Read more @[Blog](https://www.devnarayanan0.me/blog/)
 </td>
