@@ -1,19 +1,17 @@
 # @devnarayanan0
 
-<table>
+<table width="100%">
 <tr>
-<td valign="middle" width="50%">
+<td valign="middle" width="60%">
 
 **Dev Narayanan M, IN**
 
 </td>
-<td valign="middle" align="right" width="50%">
-
-[![Website](../Assets/icons/globe.svg)](https://devnarayanan0.vercel.app)&nbsp;
-[![Email](../Assets/icons/gmail.svg)](mailto:devnarayananmp@outlook.com)&nbsp;
-[![LinkedIn](../Assets/icons/linkedin.svg)](https://www.linkedin.com/in/devnarayanan0/)&nbsp;
-[![X](../Assets/icons/x.svg)](https://x.com/iDevAsh_)
-
+<td valign="middle" align="right" width="40%">
+<a href="https://devnarayanan0.vercel.app"><img src="../Assets/icons/globe.svg" height="36" alt="Website"/></a>&nbsp;
+<a href="mailto:devnarayananmp@outlook.com"><img src="../Assets/icons/gmail.svg" height="36" alt="Email"/></a>&nbsp;
+<a href="https://www.linkedin.com/in/devnarayanan0/"><img src="../Assets/icons/linkedin.svg" height="36" alt="LinkedIn"/></a>&nbsp;
+<a href="https://x.com/iDevAsh_"><img src="../Assets/icons/x.svg" height="36" alt="X"/></a>
 </td>
 </tr>
 </table>
@@ -21,7 +19,7 @@
 <table>
 <tr>
 <td valign="top" width="50%">
-<img src="github-metrics.svg" alt="Metric" />
+<img src="https://github-readme-stats.vercel.app/api?username=devnarayanan0&show_icons=true&hide_border=true&theme=transparent" alt="GitHub metrics" />
 
 Read more @[Blog](https://www.devnarayanan0.me/blog/)
 </td>
