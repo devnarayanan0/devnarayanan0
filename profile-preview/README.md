@@ -1,0 +1,43 @@
+# @devnarayanan0
+
+<table>
+<tr>
+<td valign="middle" width="50%">
+
+**Dev Narayanan M, IN**
+
+</td>
+<td valign="middle" align="right" width="50%">
+
+[![Website](../Assets/icons/globe.svg)](https://devnarayanan0.vercel.app)&nbsp;
+[![Email](../Assets/icons/gmail.svg)](mailto:devnarayananmp@outlook.com)&nbsp;
+[![LinkedIn](../Assets/icons/linkedin.svg)](https://www.linkedin.com/in/devnarayanan0/)&nbsp;
+[![X](../Assets/icons/x.svg)](https://x.com/iDevAsh_)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top" width="50%">
+<img src="github-metrics.svg" alt="Metric" />
+
+Read more @[Blog](https://www.devnarayanan0.me/blog/)
+</td>
+<td valign="top" width="50%">
+
+### Certifications
+
+<a href="https://learn.microsoft.com/api/credentials/share/en-gb/devnarayanan0/630CFBABC4C61C9F?sharingId=822E3AFDD9559FD0"><img src="../Assets/Microsoft%20Certified%20Associate%20Badge.png" height="60" alt="Azure Developer Associate (AZ-204)"/></a>
+<a href="https://www.credly.com/badges/7a81ec97-e75d-48f3-9fae-af22510c1cf9/public_url"><img src="../Assets/Nebius.png" height="60" alt="Agentic AI Builder Associate"/></a>
+<a href="https://verify.skilljar.com/c/psdund6jtece"><img src="../Assets/claudecc.png" height="60" alt="Claude Certified Architect"/></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-gb/devnarayanan0/5848E0C62679DE5F?sharingId=822E3AFDD9559FD0"><img src="../Assets/Microsoft%20Certified%20Fundamentals%20Badge.png" height="60" alt="Azure Fundamentals (AZ-900)"/></a>
+
+### Volunteering
+
+<img src="../Assets/AWSEBadge.png" height="60" alt="AWS Educate Emerging Talent Community"/>
+
+</td>
+</tr>
+</table>
